@@ -73,14 +73,6 @@ java Reversi
   <img src="https://contrib.rocks/image?repo=Scottd28/ChatRoom" alt="Contributors" />
 </a>
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
 ## Acknowledgments
 
 Base `Game` canvas and rendering framework by Dan Leyzberg and Art Simon.
-
----
-
-<div align="right">
-  <a href="#readme-top">Back to top ↑</a>
-</div>
