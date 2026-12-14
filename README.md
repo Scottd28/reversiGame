@@ -1,4 +1,4 @@
-&#x20;\<div align="center">
+\<div align="center">
 
 # Reversi
 
@@ -31,9 +31,9 @@ The project explores object-oriented programming, 2D grid management, directiona
 
 \<div align="center">
 
-\<img width="851" height="874" alt="Screenshot 2026-12-13 at 6 43 34 PM" src="https://github.com/user-attachments/assets/bd92e934-7919-4505-87cb-84dc1e2e9564" />
+<img width="851" height="874" alt="Screenshot 2026-12-13 at 6 43 34 PM" src="https://github.com/user-attachments/assets/bd92e934-7919-4505-87cb-84dc1e2e9564" />
 
-\<img width="842" height="870" alt="Screenshot 2026-12-13 at 6 44 11 PM" src="https://github.com/user-attachments/assets/3011fb0b-a346-474c-bc15-42e3fe19e9ea" />
+<img width="842" height="870" alt="Screenshot 2026-12-13 at 6 44 11 PM" src="https://github.com/user-attachments/assets/3011fb0b-a346-474c-bc15-42e3fe19e9ea" />
 
 ## Controls
 
