@@ -67,15 +67,13 @@ java Reversi
 | `Pair` | Generic coordinate-pair utility for directional vectors |
 | `Polygon` / `Shape` | Base geometric classes and interfaces |
 
-## Contributors
+### Contributors
 
-<div align="center">
-
-<a href="https://github.com/Scottd28/reversi/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=Scottd28/reversi" alt="Contributors" />
+<a href="https://github.com/Scottd28/ChatRoom/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=Scottd28/ChatRoom" alt="Contributors" />
 </a>
 
-</div>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ## Acknowledgments
 
